@@ -1,0 +1,48 @@
+John Doe
+Software Engineer
+Email: john.doe@email.com | Phone: +1-555-0123
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+SUMMARY
+Motivated Computer Science graduate with experience in full-stack development, REST APIs, and agile teamwork. Passionate about building scalable web applications.
+
+SKILLS
+Programming: Python, Java, JavaScript, TypeScript, SQL
+Frameworks: React, Node.js, Express, Flask, FastAPI
+Databases: MongoDB, MySQL, PostgreSQL
+Tools: Git, GitHub, Docker, Linux, Postman
+Concepts: Data Structures, Algorithms, REST API, Agile, Problem Solving
+
+EDUCATION
+Bachelor of Technology in Computer Science
+ABC University | 2021 - 2025 | CGPA: 8.5/10
+
+EXPERIENCE
+Software Development Intern | TechCorp | Jun 2024 - Aug 2024
+- Developed REST APIs using Node.js and Express for an internal dashboard
+- Built React frontend components and integrated with backend services
+- Collaborated with team using Git and Agile sprints
+- Improved API response time by optimizing database queries
+
+PROJECTS
+E-Commerce Web Application
+- Built a MERN stack e-commerce platform with user authentication and payment integration
+- Implemented product search, cart management, and order tracking features
+- Technologies: React, Node.js, MongoDB, Express
+
+Task Management System
+- Created a task management app with real-time updates and role-based access
+- Designed RESTful APIs and responsive UI
+- Technologies: Python, Flask, MySQL, JavaScript
+
+Student Portal
+- Developed a portal for students to access courses, assignments, and grades
+- Technologies: Java, Spring Boot, PostgreSQL, React
+
+CERTIFICATIONS
+- Python for Everybody - Coursera
+- Responsive Web Design - FreeCodeCamp
+
+ACHIEVEMENTS
+- Winner, University Hackathon 2024
+- Published research paper on web application security

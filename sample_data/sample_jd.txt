@@ -1,0 +1,23 @@
+Job Title: Software Engineer
+Company: Google
+
+About the Role:
+Google is looking for a Software Engineer to design, develop, and maintain scalable software systems.
+
+Responsibilities:
+- Design and implement high-quality software solutions
+- Write clean, efficient, and well-tested code
+- Collaborate with cross-functional teams
+- Participate in code reviews and system design discussions
+- Optimize application performance and reliability
+
+Required Skills:
+Python, Java, JavaScript, Data Structures, Algorithms, Git, SQL, REST APIs, Problem Solving
+
+Preferred Skills:
+React, Node.js, Docker, Kubernetes, AWS, CI/CD, Redis, MongoDB, Microservices, GraphQL
+
+Qualifications:
+- Bachelor's degree in Computer Science or related field
+- Strong foundation in computer science fundamentals
+- Experience with software development lifecycle

@@ -1,0 +1,93 @@
+.analyze-page {
+  max-width: 800px;
+}
+
+.analyze-section {
+  margin-bottom: 24px;
+}
+
+.file-upload input[type='file'] {
+  display: none;
+}
+
+.file-label {
+  display: block;
+  padding: 24px;
+  border: 2px dashed rgba(255, 255, 255, 0.2);
+  border-radius: 14px;
+  text-align: center;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.file-label:hover {
+  border-color: var(--primary);
+  background: rgba(79, 70, 229, 0.1);
+}
+
+.jd-mode-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.jd-tab {
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: left;
+  color: white;
+  transition: all 0.2s;
+}
+
+.jd-tab strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.jd-tab span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.jd-tab.active {
+  border-color: var(--primary);
+  background: rgba(79, 70, 229, 0.15);
+}
+
+.analyze-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 1.1rem;
+}
+
+.analyzing-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.analyzing-card {
+  text-align: center;
+  padding: 40px;
+  max-width: 400px;
+}
+
+.analyzing-card p {
+  color: var(--text-secondary);
+  margin-top: 16px;
+}
+
+@media (max-width: 700px) {
+  .jd-mode-tabs {
+    grid-template-columns: 1fr;
+  }
+}

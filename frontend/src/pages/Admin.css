@@ -1,0 +1,53 @@
+.admin-stats {
+  margin-bottom: 24px;
+}
+
+.admin-stat {
+  text-align: center;
+  padding: 28px;
+}
+
+.admin-stat span {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.admin-stat strong {
+  font-size: 2.2rem;
+  background: linear-gradient(135deg, #818cf8, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.missing-skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.missing-skill-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+}
+
+.count-badge {
+  padding: 4px 12px;
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.empty-text {
+  color: var(--text-muted);
+  text-align: center;
+  padding: 20px;
+}

@@ -1,0 +1,174 @@
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.download-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.score-cards {
+  margin-bottom: 24px;
+}
+
+.score-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+}
+
+.info-card {
+  gap: 8px;
+  text-align: center;
+}
+
+.info-label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.info-label.mt {
+  margin-top: 12px;
+}
+
+.info-value {
+  font-size: 1.8rem;
+  color: #10b981;
+}
+
+.method-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  background: rgba(79, 70, 229, 0.2);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.charts-section {
+  margin-bottom: 24px;
+}
+
+.keyword-tags {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.empty-text {
+  color: var(--text-muted);
+}
+
+.section-block {
+  margin-bottom: 24px;
+}
+
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.roadmap-card {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.roadmap-card h3 {
+  margin-bottom: 10px;
+  color: #818cf8;
+}
+
+.roadmap-card ul {
+  margin-top: 8px;
+  padding-left: 18px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.improvement-section h4,
+.interview-block h4 {
+  margin: 16px 0 8px;
+  color: #818cf8;
+}
+
+.weak-text {
+  color: #fca5a5;
+  padding: 12px;
+  background: rgba(239, 68, 68, 0.1);
+  border-radius: 8px;
+}
+
+.better-text {
+  color: #6ee7b7;
+  padding: 12px;
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: 8px;
+}
+
+.improvement-section ul,
+.interview-block ol {
+  padding-left: 20px;
+  color: var(--text-secondary);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.project-card {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 14px;
+}
+
+.project-card h3 {
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.interview-block ol {
+  font-size: 0.9rem;
+}
+
+.interview-block li {
+  margin-bottom: 8px;
+}
+
+.mt {
+  margin-top: 16px;
+}
+
+@media (max-width: 900px) {
+  .score-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .score-cards {
+    grid-template-columns: 1fr;
+  }
+}
